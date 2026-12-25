@@ -37,7 +37,7 @@ Computer Engineering Student | Software & Game Development
 
 An independent 2D fighting game built with Unity and C#.
 
-**Current version:** V0.4 Friends Alpha
+**Current public release:** V0.4.0 Public Alpha
 
 - Six playable fighters and six arenas.
 - Frame-based combat and advanced combo systems.
@@ -47,7 +47,9 @@ An independent 2D fighting game built with Unity and C#.
 - Automated gameplay testing and version control.
 - Playable Windows build.
 
-**Status:** In active development.
+**Status:** In active development. Free public alpha available for 64-bit Windows.
+
+[View Project](https://github.com/kevinyankidemir/TOMORROW) | [Download Public Alpha](https://github.com/kevinyankidemir/TOMORROW/releases/tag/v0.4.0-alpha)
 
 ## 🎯 Areas of Interest
 
